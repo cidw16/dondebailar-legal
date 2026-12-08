@@ -79,9 +79,9 @@
     </svg>
     <h1 class="doc-title">Política de Privacidad</h1>
     <p class="meta">
-      <strong>Última actualización:</strong> 5 de septiembre de 2026<br>
+      <strong>Última actualización:</strong> 8 de diciembre de 2026<br>
       <strong>Responsable:</strong> Roberto Del Cid<br>
-      <strong>Aplicación:</strong> DondeBailar (cr.dondebailar.app)<br>
+      <strong>Aplicaciones:</strong> DondeBailar (cr.dondebailar.app) y DondeBailar Organizadores (cr.dondebailar.organizadores)<br>
       <strong>Contacto:</strong> support@novaaisolutionscr.com
     </p>
   </header>
@@ -90,6 +90,8 @@
 
   <h2><span class="num">1.</span>Introducción</h2>
   <p>Esta Política de Privacidad describe cómo DondeBailar ("la app") recopila, usa y comparte información cuando usás la aplicación. Al usar DondeBailar aceptás las prácticas descritas acá.</p>
+  <p>Cubre dos aplicaciones: <strong>DondeBailar</strong>, la app para encontrar eventos y comprar entradas, y <strong>DondeBailar Organizadores</strong>, la app para quienes organizan eventos y para sus porteros. Las dos tienen el mismo responsable, usan el mismo servicio de datos (Supabase) y la misma cuenta: si ya tenés cuenta en una, entrás con la misma en la otra.</p>
+  <p>Las secciones 2 a 7 describen la app DondeBailar. Lo que trata la app DondeBailar Organizadores está en la sección 8.</p>
 
   <h2><span class="num">2.</span>Información que recopilamos</h2>
   <p><strong>Información de cuenta.</strong> Cuando creás una cuenta, recopilamos tu nombre y tu dirección de correo electrónico. Si iniciás sesión con Google, Facebook o Apple, recibimos tu nombre, tu correo, el identificador de esa cuenta y la URL de tu foto de perfil, según lo que el proveedor comparta y lo que autorices. La app no usa esa foto: queda almacenada con tu cuenta y se borra con ella. Con Sign in with Apple podés optar por ocultar tu correo real; en ese caso recibimos una dirección de reenvío proporcionada por Apple. Tus favoritos y preferencias se guardan para brindarte el servicio. La autenticación y el almacenamiento se manejan a través de Supabase. Podés eliminar tu cuenta y los datos asociados directamente desde la app (<strong>Perfil → Eliminar cuenta</strong>) o escribiéndonos a <a href="mailto:support@novaaisolutionscr.com">support@novaaisolutionscr.com</a>. Más detalles en <a href="https://dondebailar.net/eliminar-cuenta.html">Eliminación de cuenta</a>.</p>
@@ -112,11 +114,15 @@
   </ul>
 
   <h2><span class="num">4.</span>Proveedores y terceros</h2>
-  <p>Usamos servicios de terceros que procesan ciertos datos para que la app funcione:</p>
+  <p>Usamos servicios de terceros que procesan ciertos datos para que la app funcione. Estos los usan las dos apps:</p>
   <ul>
     <li><strong>Supabase</strong> — almacenamiento de datos y autenticación. <a href="https://supabase.com/privacy">Política</a></li>
+    <li><strong>Google</strong> — inicio de sesión con Google, solo si elegís esa opción. <a href="https://policies.google.com/privacy">Política</a></li>
     <li><strong>Meta (Facebook)</strong> — inicio de sesión con Facebook, solo si elegís esa opción. <a href="https://www.facebook.com/privacy/policy">Política</a></li>
     <li><strong>Apple</strong> — inicio de sesión con Apple (Sign in with Apple), solo si elegís esa opción. <a href="https://www.apple.com/legal/privacy/">Política</a></li>
+  </ul>
+  <p>Estos los usa <strong>solo la app DondeBailar</strong>; la app DondeBailar Organizadores no los incluye:</p>
+  <ul>
     <li><strong>Google AdMob</strong> — publicidad. Puede compartir el identificador de publicidad y datos de uso con Google. <a href="https://policies.google.com/privacy">Política</a></li>
     <li><strong>Firebase Crashlytics (Google)</strong> — reportes de fallos y diagnóstico. <a href="https://firebase.google.com/support/privacy">Política</a></li>
     <li><strong>Expo Push Service (Expo)</strong> — envío de notificaciones push. Recibe el identificador de notificaciones de tu dispositivo y el contenido del aviso, y lo reenvía a Firebase Cloud Messaging o a APNs. <a href="https://expo.dev/privacy">Política</a></li>
@@ -141,21 +147,33 @@
   <h2><span class="num">7.</span>Suscripciones y pagos</h2>
   <p>La versión premium se ofrece como una suscripción gestionada por Google Play (Android) o el App Store (iOS). Los pagos y renovaciones los procesa la tienda correspondiente; podés gestionar o cancelar tu suscripción desde Google Play o desde <strong>Ajustes → tu nombre → Suscripciones</strong> en iOS, en cualquier momento.</p>
 
-  <h2><span class="num">8.</span>Retención y eliminación de datos</h2>
+  <h2><span class="num">8.</span>App DondeBailar Organizadores</h2>
+  <p>DondeBailar Organizadores es la app para quienes organizan eventos publicados en DondeBailar (salones, academias y orquestas) y para sus porteros. Para usarla necesitás una cuenta con el rol de organizador o de portero de una entidad.</p>
+  <p><strong>Información de cuenta.</strong> Iniciás sesión con Google, Apple o Facebook, con la misma cuenta de la app DondeBailar. Recibimos tu nombre, tu correo y el identificador de esa cuenta, como se explica en la sección 2.</p>
+  <p><strong>Roles por entidad.</strong> Guardamos qué cuentas son organizadoras o porteras de cada entidad, quién dio el acceso, cuándo, y si se revocó.</p>
+  <p><strong>Invitaciones de porteros.</strong> Cuando un organizador invita a un portero, guardamos el correo al que va la invitación, quién la creó y cuándo vence. Cuando alguien la acepta, guardamos su cuenta y el correo con el que entró, para que el organizador pueda ver quién la usó y revocar el acceso si no era la persona esperada.</p>
+  <p><strong>Entradas de puerta.</strong> Cuando registrás entradas vendidas en la puerta, guardamos el evento, la cantidad, el precio por entrada, la hora, si se pasó el cupo y la cuenta de quien hizo el registro. No guardamos datos de las personas que compran en la puerta.</p>
+  <p><strong>Canje de entradas con QR.</strong> Al escanear una entrada comprada en DondeBailar, la marcamos como usada, con la hora. Para que el portero la reconozca, la app muestra el nombre escrito en la entrada y, si la entrada tiene mesa, la mesa y la sección. El organizador y sus porteros también ven esos datos en la lista de reservas de mesas del evento. La app no guarda esos datos en tu dispositivo.</p>
+  <p><strong>Cámara.</strong> La cámara se usa solo en vivo, para leer el código QR de las entradas. La lectura la hace tu dispositivo (en Android, con ML Kit de Google, que funciona dentro del dispositivo), y a nuestros servidores solo llega el texto del código. La app no toma fotos, no graba video y no usa el micrófono. El permiso de cámara lo podés revocar en cualquier momento desde la configuración de tu dispositivo; sin él no se puede escanear.</p>
+  <p><strong>Desbloqueo del dispositivo.</strong> Si tu dispositivo tiene huella, rostro o PIN configurados, la app te pide usarlos al abrirla. Esa verificación la hace el sistema del dispositivo: la app no recibe ni guarda tus datos biométricos.</p>
+  <p><strong>Lo que esta app no usa.</strong> DondeBailar Organizadores no muestra anuncios y no incluye Google AdMob, Firebase Crashlytics, Firebase Analytics ni notificaciones push. No usa tu ubicación ni el identificador de publicidad de tu dispositivo, y no procesa pagos.</p>
+  <p><strong>Eliminación.</strong> Cómo pedir la eliminación de una cuenta con rol de organizador o de portero, y qué se conserva, está en <a href="https://dondebailar.net/eliminar-cuenta.html">Eliminación de cuenta</a>.</p>
+
+  <h2><span class="num">9.</span>Retención y eliminación de datos</h2>
   <p>Conservamos tu información mientras tu cuenta esté activa.</p>
-  <p>Podés <strong>eliminar tu cuenta y tus datos directamente desde la app</strong>, en <strong>Perfil → Eliminar cuenta</strong>. Esto borra de forma permanente tu cuenta, tu perfil y tus favoritos.</p>
+  <p>Podés <strong>eliminar tu cuenta y tus datos directamente desde la app</strong>, en <strong>Perfil → Eliminar cuenta</strong>. Esto borra de forma permanente tu cuenta, tu perfil y tus favoritos. Si tu cuenta tiene el rol de organizador o de portero, pedí la eliminación por correo, como se explica en <a href="https://dondebailar.net/eliminar-cuenta.html">Eliminación de cuenta</a>.</p>
   <p>Los registros de compras y suscripciones se conservan según corresponda para cumplir con obligaciones legales, contables y fiscales.</p>
 
-  <h2><span class="num">9.</span>Seguridad</h2>
+  <h2><span class="num">10.</span>Seguridad</h2>
   <p>La información se transmite mediante conexiones cifradas (HTTPS) y se almacena en la infraestructura de nuestros proveedores. Ningún sistema es 100% seguro, pero tomamos medidas razonables para proteger tus datos.</p>
 
-  <h2><span class="num">10.</span>Menores de edad</h2>
+  <h2><span class="num">11.</span>Menores de edad</h2>
   <p>Para crear una cuenta o contratar una suscripción se requiere tener al menos 18 años. Los menores de esa edad pueden consultar el directorio en modo invitado con el consentimiento de su madre, padre o representante legal. No recopilamos a sabiendas información de menores sin ese consentimiento.</p>
 
-  <h2><span class="num">11.</span>Cambios a esta política</h2>
+  <h2><span class="num">12.</span>Cambios a esta política</h2>
   <p>Podemos actualizar esta política ocasionalmente. Publicaremos la versión vigente en esta misma URL con su fecha de actualización.</p>
 
-  <h2><span class="num">12.</span>Contacto</h2>
+  <h2><span class="num">13.</span>Contacto</h2>
   <p>Si tenés preguntas sobre esta política, escribinos a <a href="mailto:support@novaaisolutionscr.com">support@novaaisolutionscr.com</a>.</p>
 
   <footer>
